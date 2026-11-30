@@ -21,5 +21,8 @@ const RECIPE = [
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
+if (RECIPE.length < 1 || RECIPE.length > 1000) {
+  throw new Error(`recipe must be 1..1000 chars, got ${RECIPE.length}`);
+}
 writeFileSync(join(outDir, "entry.txt"), RECIPE, "utf8");
 console.log(`wrote entry.txt (${RECIPE.length} chars) to ${outDir}`);
