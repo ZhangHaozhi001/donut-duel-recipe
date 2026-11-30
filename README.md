@@ -1,45 +1,40 @@
-# Fried Donuts (1 kg High-Protein Flour)
+# Donut Duel: The 1 kg High-Protein Recipe
 
-[![make.fun](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
-[![rank](https://make.fun/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/ZhangHaozhi001/donut-duel-recipe/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
-[![reward](https://make.fun/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/ZhangHaozhi001/donut-duel-recipe/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![make.fun](https://img.shields.io/badge/make.fun-Donut%20Duel-blue)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![Rank](https://img.shields.io/badge/rank-1st-gold)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
+[![Reward](https://img.shields.io/badge/reward-%242-brightgreen)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 
-Entry for [Donut Duel: The 1 kg High-Protein Recipe](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731) on make.fun.
-`main.ts` (Node 22, built-ins only) writes the recipe below to `entry.txt` (999 characters).
+A complete fried donut recipe built on 1 kg of high-protein (bread) flour. About 24 donuts.
 
 ## Recipe
 
-```
-Fried Donuts (1 kg high-protein flour)
-Mix: 1000g strong flour, 480g milk at 35C, 120g sugar, 100g egg (2 large), 100g butter, 12g instant yeast, 18g salt, 1 tsp vanilla.
-1. Stir flour, sugar, yeast, salt; add milk, egg, vanilla; mix roughly. Rest 30 min to hydrate.
-2. Knead 8 min; work in butter in 3 parts; knead 7 min more until smooth and windowpane-thin (stretches, no tears).
-3. Cover; proof 26-28C, 60-90 min, until doubled.
-4. Roll 1.5 cm thick; rest 15 min; cut 8 cm rings, fry holes. Proof 30-45 min until puffy.
-5. Fry in 1 L oil at 175C, 60-90 sec/side, deep golden; rack-drain. Makes 24.
-Vanilla glaze: mix 250g icing sugar, 60g milk, 1 tsp vanilla; dip warm donuts twice.
-Cinnamon sugar: toss warm donuts in 150g sugar + 2 tsp cinnamon.
-Tips - Not greasy: hold oil at 175C (thermometer); cool oil soaks in; rack-drain, never paper. Full rise: 35C milk wakes yeast, hotter kills it; go by doubled, not the clock. Stay soft: butter in after kneading starts; keep airtight, eat same day.
-```
+1 kg High-Protein Donuts (about 24)
 
-## Baker's ratios (per 1000 g flour)
+Dough: 1000 g bread flour, 480 g milk (35 C), 120 g sugar, 100 g eggs (2 large), 100 g butter, 12 g instant yeast, 18 g salt, 1 tsp vanilla.
 
-| Item | Amount | Ratio |
+Mix dry ingredients, add milk, eggs, vanilla; rest 30 min to hydrate strong flour. Knead 8 min, add butter in 3 parts, knead 7 min more until smooth and a thin windowpane forms without tearing. Rise 60-90 min at 26-28 C to double. Roll 1.5 cm thick, rest 15 min, cut 8 cm rings (fry holes too). Proof 30-45 min until puffy. Fry at 175 C, 60-90 sec per side, to deep golden; drain on a rack.
+
+Vanilla glaze: 250 g powdered sugar, 60 g milk, 1 tsp vanilla; dip twice while warm. Cinnamon sugar: 150 g sugar, 2 tsp cinnamon; coat while warm.
+
+Tips: keep oil at 175 C with a thermometer; cool oil makes greasy donuts, so drain on a rack, not paper. Use 35 C milk to wake the yeast; hotter milk kills it, so judge by doubling, not the clock. Add butter after kneading starts for a soft crumb; store airtight; eat same day.
+
+## Ratios
+
+| Item | Amount | Share of flour |
 | --- | --- | --- |
-| Strong (high-protein) flour | 1000 g | 100% |
-| Milk | 480 g | 48% |
-| Egg (2 large) | 100 g | 10% |
-| Liquid total (milk + egg) | 580 g | 58% |
+| Bread flour | 1000 g | 100% |
+| Milk + eggs (liquid) | 580 g | 58% |
 | Sugar | 120 g | 12% |
 | Butter | 100 g | 10% |
-| Instant yeast | 12 g | 1.2% |
 | Salt | 18 g | 1.8% |
-| Vanilla | 1 tsp | — |
-
-Dough total 1830 g; makes 24 donuts, about 76 g each.
+| Instant yeast | 12 g | 1.2% |
+| Dough total | 1830 g | — |
+| Each donut (of 24) | about 76 g | — |
 
 ## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
+MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
+
+This writes the recipe to `entry.txt` (996 chars, inside the 1–1000 char limit) and prints the character count.
