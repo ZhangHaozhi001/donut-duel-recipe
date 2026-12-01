@@ -1,40 +1,24 @@
 # Donut Duel: The 1 kg High-Protein Recipe
-
 [![make.fun · u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 [![rank](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/ZhangHaozhi001/donut-duel-recipe/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 [![reward](https://make.fun/badge/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731/ZhangHaozhi001/donut-duel-recipe/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731)
 
-A complete fried donut recipe built on 1 kg of high-protein (bread) flour. About 24 donuts.
+## Files in this repo
 
-## Recipe
+- `main.ts` — the whole entry: it embeds the recipe text and writes it to `/output/entry.txt` when run.
+- `.makefun/owner.json` — the wallet that owns this entry.
+- `LICENSE` — the MIT license for the entry code.
 
-1 kg High-Protein Donuts (about 24)
+## About this entry
 
-Dough: 1000 g bread flour, 480 g milk (35 C), 120 g sugar, 100 g eggs (2 large), 100 g butter, 12 g instant yeast, 18 g salt, 1 tsp vanilla.
+This project shares a fried donut recipe built around a full kilogram of high-protein bread flour. The batch makes two dozen soft rings, plus the cut-out holes, and it finishes with two simple toppings so part of the batch can be glazed and part can be rolled in cinnamon sugar.
 
-Mix dry ingredients, add milk, eggs, vanilla; rest 30 min to hydrate strong flour. Knead 8 min, add butter in 3 parts, knead 7 min more until smooth and a thin windowpane forms without tearing. Rise 60-90 min at 26-28 C to double. Roll 1.5 cm thick, rest 15 min, cut 8 cm rings (fry holes too). Proof 30-45 min until puffy. Fry at 175 C, 60-90 sec per side, to deep golden; drain on a rack.
+The recipe is written for a home kitchen: it leans on an autolyse rest, a thorough knead to a windowpane, a warm rise judged by doubling, and a steady frying temperature so the rings come out golden instead of greasy.
 
-Vanilla glaze: 250 g powdered sugar, 60 g milk, 1 tsp vanilla; dip twice while warm. Cinnamon sugar: 150 g sugar, 2 tsp cinnamon; coat while warm.
+## What the program does
 
-Tips: keep oil at 175 C with a thermometer; cool oil makes greasy donuts, so drain on a rack, not paper. Use 35 C milk to wake the yeast; hotter milk kills it, so judge by doubling, not the clock. Add butter after kneading starts for a soft crumb; store airtight; eat same day.
+The TypeScript program in `main.ts` keeps the complete recipe text in a single string constant. When it runs, it first checks that the text length sits inside the allowed range, and then it writes the text unchanged to `/output/entry.txt`, creating the output folder first when it does not exist yet.
 
-## Ratios
+## Running it locally
 
-| Item | Amount | Share of flour |
-| --- | --- | --- |
-| Bread flour | 1000 g | 100% |
-| Milk + eggs (liquid) | 580 g | 58% |
-| Sugar | 120 g | 12% |
-| Butter | 100 g | 10% |
-| Salt | 18 g | 1.8% |
-| Instant yeast | 12 g | 1.2% |
-| Dough total | 1830 g | — |
-| Each donut (of 24) | about 76 g | — |
-
-## Run
-
-```sh
-MAKEFUN_OUTPUT_DIR=/output node main.ts
-```
-
-This writes the recipe to `entry.txt` (996 chars, inside the 1–1000 char limit) and prints the character count.
+Install a recent Node.js runtime with TypeScript support, or compile the file with your preferred TypeScript toolchain, then run the compiled program. After a successful run, look for the finished recipe text at `/output/entry.txt`.
